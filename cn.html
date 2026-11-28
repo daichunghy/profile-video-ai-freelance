@@ -4,9 +4,9 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="description" content="Ben——专为无露脸 YouTube 频道提供 AI 视频制作。脚本、配音、画面、封面一站式完成，48–72 小时交付。体验视频 $10 起。" />
+    <meta name="description" content="Ben——专为无露脸 YouTube 频道提供 AI 视频制作。脚本、配音、画面、封面一站式完成，48–72 小时交付。体验视频 $5 起。" />
     <meta property="og:title" content="Ben — 为无露脸 YouTube 频道提供 AI 视频制作" />
-    <meta property="og:description" content="为无露脸 YouTube 频道制作完整视频——脚本、配音、画面、字幕与封面，48–72 小时交付。首支视频 $10。" />
+    <meta property="og:description" content="为无露脸 YouTube 频道制作完整视频——脚本、配音、画面、字幕与封面，48–72 小时交付。首支视频 $5。" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://profile-video-ai-freelance.vercel.app/cn.html" />
     <link rel="icon" href="data:," />
@@ -223,6 +223,12 @@
       .toggle button { border: 0; background: transparent; color: var(--ink); font-family: var(--font-body); font-size: 14px; padding: 8px 18px; cursor: pointer; }
       .toggle button.on { background: var(--ink); color: var(--paper); }
       .price-note p { margin: 0; font-size: 14px; color: var(--muted); }
+.discount-strip { margin-top: 24px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); padding: 20px 22px; }
+.discount-strip h3 { margin: 0 0 12px; font-size: 16px; }
+.discount-tiers { display: flex; flex-wrap: wrap; gap: 10px; }
+.discount-tiers span { border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; font-size: 14px; }
+.discount-tiers b { color: var(--accent); }
+@media (max-width: 640px) { .discount-tiers span { flex: 1 1 100%; text-align: center; } }
       .price-grid { display: grid; gap: 20px; }
       @media (min-width: 900px) { .price-grid { grid-template-columns: repeat(4, 1fr); } }
       .price-card { border: 1px solid var(--line); border-radius: var(--radius); padding: 28px 24px; display: flex; flex-direction: column; gap: 12px; background: var(--paper); }
@@ -317,7 +323,7 @@
         <h1 class="blur-label">您好，我是 Ben，<br />一名专为无露脸 YouTube 频道服务的 AI 视频制作人</h1>
         <p class="typewriter"><span id="twText"></span><span class="cursor" id="twCursor"></span></p>
         <div class="pills" id="pills">
-          <a class="pill pill-solid" href="#pricing">先做一条 $10 体验视频</a>
+          <a class="pill pill-solid" href="#pricing">先做一条 $5 体验视频</a>
           <a class="pill pill-solid" href="#work">看看作品</a>
           <a class="pill pill-solid" href="#pricing">明码标价</a>
           <a class="pill pill-solid" href="#process">合作流程</a>
@@ -337,7 +343,7 @@
           <div class="stat"><b>140+</b><span>条视频由我亲自运营的频道出品：脚本、配音、剪辑、发布全包</span></div>
           <div class="stat"><b>73,586</b><span>仅 Pocket English Daily 一个频道的播放量——真实频道，真实留存数据</span></div>
           <div class="stat"><b>48–72h</b><span>每条视频的标准交付周期，从脚本到可直接上传的成片</span></div>
-          <div class="stat"><b>Full HD</b><span>1920×1080 交付，每条视频都配定制封面</span></div>
+          <div class="stat"><b>Full HD</b><span>1920×1080 交付，每条视频都配逐词同步字幕</span></div>
         </div>
       </section>
 
@@ -380,26 +386,28 @@
       <!-- pricing -->
       <section class="wrap" id="pricing">
         <div class="sec-head"><span class="sec-num">02</span><h2>价格亲民，明码标价</h2></div>
-        <p class="sec-sub">价格刻意低于大机构：我正在积累客户和口碑，早期客户享受创始价。第一条故意做便宜——先看作品，再谈量。</p>
+        <p class="sec-sub">价格刻意低于大机构：我正在积累客户和口碑，早期客户享受创始价。第一条故意做便宜，先看作品，再谈量。</p>
         <div class="price-note">
           <div class="toggle" role="group" aria-label="货币">
             <button type="button" id="curUsd" class="on">美元 $</button>
             <button type="button" id="curVnd">越南盾 ₫</button>
           </div>
-          <p>新客户统一价——所有客户一个价，以美元计。平台费用（Upwork/Fiverr）走平台——您看到的价格就是最终价格。</p>
+          <p>新客户统一价，所有客户一个价，以美元计。您看到的价格就是最终价格。</p>
           <p>价格卡上的人民币金额为参考价，最终以美元结算。</p>
-          <p>具体用哪一档，取决于视频类型和制作复杂度：简单、标准或复杂（场景多、动态特效重、制作讲究的，落在该格式的高档）。套餐之外的需求——多一种字幕语言、多一张封面、加急交付、多一个格式——开工前都会单列一项报价，总价提前定死，心里有数。</p>
+          <p>具体用哪一档，取决于视频类型和制作复杂度：简单、标准或复杂（场景多、动态特效重、制作讲究的，落在该格式的高档）。套餐之外的需求，多一种字幕语言、定制封面、加急交付、多一个格式，开工前都会单列一项报价，总价提前定死，心里有数。每条视频都含配音、画面、全高清剪辑、字幕、2 轮小修改，48 至 72 小时交付。定制封面为可选加项，不含在视频价格内。</p>
         </div>
         <div class="price-grid">
           <article class="price-card">
             <span class="plan">体验版</span>
-            <div><span class="amount" data-usd="$10" data-vnd="257k₫">$10</span> <span class="per">/ 条（约 ¥72）</span></div>
-            <p class="muted">一条短视频，范围明确——最快看我们合不合拍。</p>
+            <div><span class="amount" data-usd="$5" data-vnd="128k₫">$5</span> <span class="per">/ 条（约 ¥36）</span></div>
+            <p class="muted">每位新客户限一条：范围明确的短视频，最快看我们合不合拍。</p>
             <ul>
-              <li>1 条视频，最长约 5 分钟</li>
-              <li>脚本、AI 配音、画面、剪辑</li>
-              <li>含封面</li> <li>含字幕 + 2 轮小修改</li>
-              <li>48 小时交付</li>
+              <li>1 条视频，最长 5 分钟</li>
+              <li>配音、画面、全高清剪辑</li>
+              <li>含字幕</li>
+              <li>2 轮小修改</li>
+              <li>交付后付款</li>
+              <li>48 至 72 小时交付</li>
             </ul>
           </article>
           <article class="price-card">
@@ -407,39 +415,51 @@
             <div><span class="amount" data-usd="$20" data-vnd="514k₫">$20</span> <span class="per">/ 条（约 ¥144）</span></div>
             <p class="muted">成长型无露脸频道的主力选择。</p>
             <ul>
-              <li>1 条视频，最长约 15 分钟</li>
-              <li>包含体验版全部内容</li>
+              <li>1 条视频，最长 15 分钟</li>
+              <li>配音、画面、全高清剪辑</li>
               <li>逐词同步字幕</li>
-              <li>2 轮修改</li>
-              <li>72 小时交付</li>
+              <li>2 轮小修改</li>
+              <li>48 至 72 小时交付</li>
             </ul>
           </article>
           <article class="price-card hot">
             <span class="badge">最超值</span>
             <span class="plan">长视频版</span>
             <div><span class="amount" data-usd="$40" data-vnd="1028k₫">$40</span> <span class="per">/ 条（约 ¥288）</span></div>
-            <p class="muted">完整故事长片——我自己的频道就在用这个格式。</p>
+            <p class="muted">完整故事长片，我自己的频道就在用这个格式。</p>
             <ul>
-              <li>1 条视频，15–30 分钟</li>
+              <li>1 条视频，15 至 30 分钟</li>
               <li>经调研、按场景推进的脚本</li>
               <li>电影感画面，风格统一</li>
-              <li>海报级封面 + 字幕</li>
-              <li>2 轮修改 · 72 小时交付</li>
+              <li>含字幕</li>
+              <li>2 轮小修改</li>
+              <li>48 至 72 小时交付</li>
             </ul>
           </article>
           <article class="price-card">
             <span class="plan">短视频套餐</span>
-            <div><span class="amount" data-usd="$6" data-vnd="154k₫">$6</span> <span class="per">/ 条（约 ¥43）</span></div>
-            <p class="muted">竖屏短视频，一次做 12 条。整包 $72（约 ¥518）。</p>
+            <div><span class="amount" data-usd="$5" data-vnd="128k₫">$5</span> <span class="per">/ 条（约 ¥36）</span></div>
+            <p class="muted">竖屏短视频与 Reels，一次做 12 条。整包 $50（约 ¥360）。</p>
             <ul>
-              <li>一次 12 条短视频</li>
+              <li>单条 $5，整包 12 条 $50</li>
+              <li>含从已交付长视频剪出的短片</li>
               <li>9:16，1080×1920，开场先抓钩子</li>
               <li>弹窗字幕，与配音同步</li>
               <li>含标题和简介</li>
             </ul>
           </article>
         </div>
-        <p class="muted">可选加项（固定价）：多一种字幕语言 +$6 · 多一张封面图 +$4 · 多一种尺寸版本 +$4 · 24 小时加急 +$10 · 多一轮修改 +$6。</p>
+        <p class="muted">超过 30 分钟的视频、动态特效繁重或多交付物的定制需求，单独报价。</p>
+        <p class="muted">可选加项（固定价）：定制封面 +$4 · 多一种字幕语言 +$6 / 条 · 多一种尺寸版本 +$4 · 24 小时加急 +$10 · 多一轮修改 +$6 / 轮 · 源文件 / 工程文件单独报价。</p>
+        <div class="discount-strip">
+          <h3>按订单总额的量折扣</h3>
+          <div class="discount-tiers">
+            <span>不超过 $100：<b>减 2%</b></span>
+            <span>超过 $100 至 $300：<b>减 5%</b></span>
+            <span>超过 $300：<b>减 10%</b></span>
+          </div>
+        </div>
+        <p class="muted">价格以美元计，可通过 Wise 或 PayPal 付款。如以越南盾付款，按确认订单当日越南外贸银行（Vietcombank）的美元卖出价换算。</p>
       </section>
 
       <!-- process -->
@@ -468,7 +488,7 @@
           </div>
           <div class="pitch-row">
             <h3>让体验版说话</h3>
-            <p>我不写长篇自荐信，直接拿 $10 体验版当第一个里程碑。您几乎零风险；我用您真实的选题来证明流程，而不是拿通用样片糊弄。</p>
+            <p>我不写长篇自荐信，直接拿 $5 体验版当第一个里程碑。您几乎零风险；我用您真实的选题来证明流程，而不是拿通用样片糊弄。</p>
           </div>
           <div class="pitch-row">
             <h3>一份可以照抄的提案</h3>
@@ -477,7 +497,7 @@
 
 您的选题正合我的故事制作流程：调研脚本 → AI 配音 → 电影感画面 → 封面，全高清，72 小时交付。
 
-先给我一条 $10 体验版（最长 5 分钟）作为里程碑 1。如果比不上您现有的，后面的就不用下单。需要的话，我可以把频道链接发您看。</code>
+先给我一条 $5 体验版（最长 5 分钟）作为里程碑 1。如果比不上您现有的，后面的就不用下单。需要的话，我可以把频道链接发您看。</code>
             </p>
           </div>
           <div class="pitch-row">
@@ -522,7 +542,7 @@
       <!-- contact -->
       <section class="wrap" id="contact">
         <div class="contact-band">
-          <h2>第一条视频：$10。<br />48 小时交付。</h2>
+          <h2>第一条视频：$5。<br />48 小时交付。</h2>
           <p>把您的领域和一个选题发我。您会先拿到脚本草稿确认——脚本抓不住您，直接走人。</p>
           <div class="contact-actions">
             <a class="pill pill-solid" href="mailto:daichunghy@gmail.com?subject=%E6%88%91%E6%83%B3%E5%81%9A%E4%B8%80%E6%9D%A1%E4%BD%93%E9%AA%8C%E8%A7%86%E9%A2%91&body=%E6%82%A8%E5%A5%BD%20Ben%EF%BC%8C%0A%0A%E6%88%91%E7%9A%84%E9%A2%91%E9%81%93%E9%A2%86%E5%9F%9F%EF%BC%9A%0A%E9%80%89%E9%A2%98%EF%BC%9A%0A%E5%8F%82%E8%80%83%E9%A2%91%E9%81%93%EF%BC%9A%0A">开始体验</a>
@@ -594,7 +614,7 @@
         }
 
         /* ----- typewriter ----- */
-        var TEXT = '很高兴您来。您出频道——我出脚本、配音和成片。第一条视频 48 小时交付，$10 起。我们先做哪一条？';
+        var TEXT = '很高兴您来。您出频道——我出脚本、配音和成片。第一条视频 48 小时交付，$5 起。我们先做哪一条？';
         var out = document.getElementById('twText');
         var cursor = document.getElementById('twCursor');
         if (reduceMotion) {
