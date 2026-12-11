@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="A practical checklist for hiring an AI video producer for a faceless YouTube channel: what to ask, red flags, a brief template and how to run a low-risk trial." />
+    <meta property="og:title" content="How to Hire an AI Video Producer for a Faceless YouTube Channel (Checklist)" />
+    <meta property="og:description" content="A practical checklist for hiring an AI video producer for a faceless YouTube channel: what to ask, red flags, a brief template and how to run a low-risk trial." />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://profile-video-ai-freelance.vercel.app/guides/how-to-hire-ai-video-producer-faceless-youtube.html" />
+    <link rel="icon" href="data:," />
+    <link rel="canonical" href="https://profile-video-ai-freelance.vercel.app/guides/how-to-hire-ai-video-producer-faceless-youtube.html" />
+    <meta property="og:image" content="https://profile-video-ai-freelance.vercel.app/assets/img-0276f1d849.webp" />
+    <meta property="og:site_name" content="Ben" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="How to Hire an AI Video Producer for a Faceless YouTube Channel (Checklist)" />
+    <meta name="twitter:description" content="A practical checklist for hiring an AI video producer for a faceless YouTube channel: what to ask, red flags, a brief template and how to run a low-risk trial." />
+    <meta name="twitter:image" content="https://profile-video-ai-freelance.vercel.app/assets/img-0276f1d849.webp" />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <link rel="preconnect" href="https://db.onlinewebfonts.com" crossorigin />
+    <link rel="dns-prefetch" href="https://db.onlinewebfonts.com" />
+    <link rel="preload" as="image" href="/assets/img-0276f1d849.webp" type="image/webp" fetchpriority="high" />
+    <link rel="stylesheet" href="https://db.onlinewebfonts.com/c/5ac3fe7c6abd2f62067f266d89671492?family=HelveticaNowDisplay-Medium" />
+    <link rel="stylesheet" href="https://db.onlinewebfonts.com/c/1aa3377e489837a26d019bba501e779d?family=HelveticaNowDisplayW01-Rg" />
+    <title>How to Hire an AI Video Producer for a Faceless YouTube Channel (Checklist)</title>
+    <style>
+      :root {
+        --font-heading: 'HelveticaNowDisplay-Medium', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        --font-body: 'HelveticaNowDisplayW01-Rg', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        --ink: #0a0a0a;
+        --paper: #ffffff;
+        --paper-dim: rgba(255, 255, 255, 0.72);
+        --line: rgba(10, 10, 10, 0.12);
+        --accent: #c8102e;
+        --accent-soft: #fdeef0;
+        --card: #f6f5f2;
+        --muted: #55534e;
+        --radius: 18px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --ink: #f4f3ef;
+          --paper: #101010;
+          --paper-dim: rgba(16, 16, 16, 0.72);
+          --line: rgba(244, 243, 239, 0.16);
+          --accent: #ff5b74;
+          --accent-soft: #2a1218;
+          --card: #1a1a18;
+          --muted: #a8a49b;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: var(--font-body);
+        color: var(--ink);
+        background: var(--paper);
+        -webkit-font-smoothing: antialiased;
+      }
+      a { color: inherit; }
+      ::selection { background: var(--accent); color: #fff; }
+
+      /* ---------- background image + video (mouse-scrubbed) ---------- */
+      .bg-poster {
+        position: fixed; inset: 0; z-index: 0;
+        width: 100%; height: 100%;
+        object-fit: cover; object-position: 70% center;
+        background: #d9d6cf;
+      }
+      .bg-video {
+        position: fixed; inset: 0; z-index: 0;
+        width: 100%; height: 100%;
+        object-fit: cover; object-position: 70% center;
+        background: transparent;
+      }
+      .bg-scrim {
+        position: fixed; inset: 0; z-index: 0; pointer-events: none;
+        background: linear-gradient(100deg, rgba(255,255,255,0.55) 0%, rgba(255,255,255,0.12) 46%, rgba(255,255,255,0) 70%);
+      }
+      @media (max-width: 767px) {
+        .bg-scrim { background: linear-gradient(to top, rgba(255,255,255,0.5) 0%, rgba(255,255,255,0.08) 45%, rgba(255,255,255,0) 65%); }
+      }
+      @media (prefers-color-scheme: dark) {
+        .bg-scrim { background: linear-gradient(100deg, rgba(0,0,0,0.62) 0%, rgba(0,0,0,0.25) 46%, rgba(0,0,0,0.05) 70%); }
+        .bg-poster { background: #141414; }
+      }
+      @media (prefers-color-scheme: dark) and (max-width: 767px) {
+        .bg-scrim { background: linear-gradient(to top, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.12) 45%, rgba(0,0,0,0) 65%); }
+      }
+      .scrub-hint {
+        position: fixed; right: 20px; bottom: 18px; z-index: 2;
+        font-size: 12px; letter-spacing: 0.04em; color: var(--ink); opacity: 0.55;
+        pointer-events: none; user-select: none;
+      }
+      @media (max-width: 767px) { .scrub-hint { display: none; } }
+
+      /* ---------- navbar ---------- */
+      .nav {
+        position: fixed; top: 0; left: 0; right: 0; z-index: 10;
+        display: flex; justify-content: space-between; align-items: center;
+        padding: 16px 20px;
+      }
+      @media (min-width: 640px) { .nav { padding: 20px 32px; } }
+      .logo {
+        display: flex; align-items: center; gap: 12px; text-decoration: none;
+        font-family: var(--font-heading);
+        font-size: 21px; letter-spacing: -0.02em; color: var(--ink);
+      }
+      @media (min-width: 640px) { .logo { font-size: 26px; } }
+      .logo .ast { font-size: 25px; letter-spacing: -0.02em; user-select: none; color: var(--accent); }
+      @media (min-width: 640px) { .logo .ast { font-size: 30px; } }
+      .nav-links { display: none; font-size: 23px; color: var(--ink); }
+      .nav-links a { text-decoration: none; transition: opacity 0.2s; }
+      .nav-links a:hover { opacity: 0.6; }
+      .nav-cta { display: none; font-size: 23px; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; transition: opacity 0.2s; }
+      .nav-cta:hover { opacity: 0.6; }
+      @media (min-width: 768px) { .nav-links, .nav-cta { display: block; } }
+      .burger {
+        display: flex; flex-direction: column; gap: 5px;
+        background: none; border: 0; padding: 8px 2px; cursor: pointer; z-index: 11;
+      }
+      @media (min-width: 768px) { .burger { display: none; } }
+      .burger span { display: block; width: 24px; height: 2px; background: var(--ink); transition: transform 0.3s, opacity 0.3s; }
+      .burger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+      .burger.open span:nth-child(2) { opacity: 0; }
+      .burger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+      .mobile-menu {
+        position: fixed; inset: 0; z-index: 9;
+        background: var(--paper-dim); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+        display: none; flex-direction: column; justify-content: center;
+        padding: 0 32px; gap: 32px;
+      }
+      .mobile-menu.open { display: flex; animation: menuIn 0.3s ease; }
+      @keyframes menuIn { from { opacity: 0; } to { opacity: 1; } }
+      .mobile-menu a { font-size: 32px; font-weight: 500; text-decoration: none; color: var(--ink); }
+      .mobile-menu a.under { text-decoration: underline; text-underline-offset: 4px; }
+      @media (min-width: 768px) { .mobile-menu { display: none; } }
+
+      /* ---------- hero ---------- */
+      .hero {
+        position: relative; z-index: 1;
+        height: 100vh; height: 100svh;
+        display: flex; flex-direction: column; justify-content: flex-end;
+        padding: 0 20px 48px; overflow: hidden;
+      }
+      @media (min-width: 640px) { .hero { padding: 0 32px 48px; } }
+      @media (min-width: 768px) { .hero { justify-content: center; padding: 0 40px; } }
+      .hero-inner { max-width: 36rem; position: relative; z-index: 1; }
+      .blur-label {
+        pointer-events: none; user-select: none;
+        margin: 0 0 20px;
+        font-size: clamp(18px, 4vw, 26px); line-height: 1.3; font-weight: 400;
+      }
+      @media (min-width: 640px) { .blur-label { margin-bottom: 24px; } }
+      .typewriter {
+        margin: 0 0 20px; min-height: 54px;
+        font-size: clamp(18px, 4vw, 26px); line-height: 1.35; font-weight: 400;
+      }
+      @media (min-width: 640px) { .typewriter { margin-bottom: 24px; } }
+      .cursor {
+        display: inline-block; width: 2px; height: 1.1em;
+        background: var(--ink); vertical-align: middle; margin-left: 2px;
+        animation: blink 1s step-end infinite;
+      }
+      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+      .pills {
+        display: flex; flex-wrap: wrap; gap: 0;
+        opacity: 0; transform: translateY(8px);
+        transition: opacity 0.4s ease, transform 0.4s ease;
+      }
+      .pills.visible { opacity: 1; transform: translateY(0); }
+      .pill {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        border-radius: 999px; white-space: nowrap; cursor: pointer;
+        font-family: var(--font-body);
+        font-size: 13px; padding: 0.3em 16px; margin: 0 0.2em 0.4em 0;
+        transition: background 0.2s, color 0.2s, border-color 0.2s;
+        text-decoration: none;
+      }
+      @media (min-width: 640px) { .pill { font-size: 15px; padding: 0.3em 20px; gap: 12px; } }
+      .pill-solid { background: var(--paper); color: #0a0a0a; border: 1px solid rgba(10,10,10,0.1); }
+      @media (prefers-color-scheme: dark) { .pill-solid { color: #0a0a0a; } }
+      .pill-solid:hover { background: #0a0a0a; color: #fff; }
+      .pill-outline { background: transparent; color: #fff; border: 1px solid #fff; text-shadow: 0 1px 8px rgba(0,0,0,0.35); }
+      @media (prefers-color-scheme: dark) { .pill-outline { color: #fff; border-color: #fff; } }
+      .pill-outline:hover { background: #fff; color: #0a0a0a; text-shadow: none; }
+      .pill-outline .mail { text-decoration: underline; text-underline-offset: 2px; }
+      .pill svg { flex: none; }
+      .copied-note { font-size: 13px; margin: 6px 2px 0; min-height: 18px; color: var(--ink); opacity: 0; transition: opacity 0.25s; }
+      .copied-note.show { opacity: 0.75; }
+
+      /* ---------- content sections ---------- */
+      .sheet {
+        position: relative; z-index: 1;
+        background: var(--paper); color: var(--ink);
+        border-top: 1px solid var(--line);
+      }
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 72px 20px; }
+      @media (min-width: 640px) { .wrap { padding: 96px 32px; } }
+      .sec-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 14px; }
+      .sec-num { font-size: 14px; color: var(--accent); font-family: var(--font-heading); }
+      h2 { font-family: var(--font-heading); font-size: clamp(30px, 5vw, 46px); letter-spacing: -0.02em; margin: 0; font-weight: 500; }
+      .sec-sub { font-size: clamp(16px, 2.4vw, 19px); line-height: 1.55; color: var(--muted); max-width: 640px; margin: 0 0 40px; }
+
+      .stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; margin-bottom: 8px; }
+      @media (min-width: 768px) { .stats { grid-template-columns: repeat(4, 1fr); } }
+      .stat { background: var(--paper); padding: 26px 22px; }
+      .stat b { display: block; font-family: var(--font-heading); font-size: clamp(28px, 4vw, 40px); font-weight: 500; letter-spacing: -0.02em; }
+      .stat span { font-size: 14px; color: var(--muted); line-height: 1.45; display: block; margin-top: 6px; }
+
+      .work-grid { display: grid; gap: 20px; }
+      @media (min-width: 768px) { .work-grid { grid-template-columns: 1fr 1fr; } }
+      .work-card { background: var(--card); border-radius: var(--radius); padding: 30px 26px; display: flex; flex-direction: column; gap: 14px; }
+      .work-card .tag { align-self: flex-start; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; color: var(--muted); }
+      .work-card h3 { font-family: var(--font-heading); font-size: 26px; margin: 0; font-weight: 500; letter-spacing: -0.01em; }
+      .work-card p { margin: 0; line-height: 1.6; color: var(--muted); font-size: 16px; }
+      .work-card ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; font-size: 15px; }
+      .work-card ul li::before { content: "— "; color: var(--accent); }
+      .work-card a.watch { margin-top: auto; font-size: 16px; text-decoration: underline; text-underline-offset: 3px; }
+      .work-card a.watch:hover { opacity: 0.65; }
+      .work-card .embed { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; background: #000; }
+      .work-card .embed.short { aspect-ratio: 9 / 16; max-width: 270px; margin: 0 auto; }
+      .work-card .embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+      .work-card .embed-cap { font-size: 13px; color: var(--muted); margin: 0; }
+
+      .price-note { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-bottom: 28px; }
+      .toggle { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+      .toggle button { border: 0; background: transparent; color: var(--ink); font-family: var(--font-body); font-size: 14px; padding: 8px 18px; cursor: pointer; }
+      .toggle button.on { background: var(--ink); color: var(--paper); }
+      .price-note p { margin: 0; font-size: 14px; color: var(--muted); }
+.discount-strip { margin-top: 24px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); padding: 20px 22px; }
+.discount-strip h3 { margin: 0 0 12px; font-size: 16px; }
+.discount-tiers { display: flex; flex-wrap: wrap; gap: 10px; }
+.discount-tiers span { border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; font-size: 14px; }
+.discount-tiers b { color: var(--accent); }
+@media (max-width: 640px) { .discount-tiers span { flex: 1 1 100%; text-align: center; } }
+      .price-grid { display: grid; gap: 20px; }
+      @media (min-width: 900px) { .price-grid { grid-template-columns: repeat(4, 1fr); } }
+      .price-card { border: 1px solid var(--line); border-radius: var(--radius); padding: 28px 24px; display: flex; flex-direction: column; gap: 12px; background: var(--paper); }
+      .price-card.hot { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+      .price-card.hot .muted { color: inherit; opacity: 0.7; }
+      .price-card .plan { font-size: 13px; letter-spacing: 0.07em; text-transform: uppercase; }
+      .price-card .amount { font-family: var(--font-heading); font-size: 44px; letter-spacing: -0.02em; line-height: 1; }
+      .price-card .per { font-size: 14px; }
+      .price-card ul { margin: 4px 0 0; padding: 0; list-style: none; display: grid; gap: 9px; font-size: 15px; line-height: 1.45; }
+      .price-card ul li::before { content: "✓ "; color: var(--accent); font-weight: 700; }
+      .price-card.hot ul li::before { color: var(--accent); }
+      .price-card .muted { color: var(--muted); font-size: 14px; line-height: 1.5; }
+      .price-card a.order { margin-top: auto; text-align: center; border-radius: 999px; padding: 11px 18px; font-size: 15px; text-decoration: none; border: 1px solid currentColor; transition: background 0.2s, color 0.2s, opacity 0.2s; }
+      .price-card a.order:hover { opacity: 0.75; }
+      .price-card.hot a.order { background: var(--accent); border-color: var(--accent); color: #fff; }
+      .badge { align-self: flex-start; background: var(--accent); color: #fff; font-size: 12px; letter-spacing: 0.05em; text-transform: uppercase; border-radius: 999px; padding: 4px 12px; }
+
+      .steps { display: grid; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+      @media (min-width: 768px) { .steps { grid-template-columns: repeat(4, 1fr); } }
+      .step { background: var(--paper); padding: 26px 22px; }
+      .step .n { font-family: var(--font-heading); font-size: 15px; color: var(--accent); }
+      .step h3 { font-family: var(--font-heading); font-weight: 500; font-size: 20px; margin: 10px 0 8px; }
+      .step p { margin: 0; font-size: 15px; line-height: 1.55; color: var(--muted); }
+
+      .pitch-list { display: grid; gap: 0; border-top: 1px solid var(--line); }
+      .pitch-row { display: grid; gap: 6px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+      @media (min-width: 768px) { .pitch-row { grid-template-columns: 300px 1fr; gap: 24px; } }
+      .pitch-row h3 { font-family: var(--font-heading); font-weight: 500; font-size: 20px; margin: 0; }
+      .pitch-row p { margin: 0; line-height: 1.6; color: var(--muted); font-size: 16px; }
+      .pitch-row code { display: block; margin-top: 10px; background: var(--card); border-radius: 10px; padding: 14px 16px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13.5px; line-height: 1.6; white-space: pre-wrap; color: var(--ink); }
+
+      .faq { display: grid; gap: 0; border-top: 1px solid var(--line); }
+      details.faq-item { border-bottom: 1px solid var(--line); padding: 20px 0; }
+      details.faq-item summary { cursor: pointer; font-family: var(--font-heading); font-size: 19px; font-weight: 500; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+      details.faq-item summary::-webkit-details-marker { display: none; }
+      details.faq-item summary::after { content: "+"; color: var(--accent); font-size: 24px; line-height: 1; }
+      details.faq-item[open ] summary::after { content: "–"; }
+      details.faq-item p { margin: 12px 0 0; line-height: 1.6; color: var(--muted); max-width: 680px; }
+
+      .contact-band { background: var(--ink); color: var(--paper); border-radius: var(--radius); padding: 44px 28px; }
+      @media (min-width: 640px) { .contact-band { padding: 56px 44px; } }
+      .contact-band h2 { color: var(--paper); }
+      .contact-band p { color: inherit; opacity: 0.75; line-height: 1.6; max-width: 560px; font-size: 17px; }
+      .contact-actions { display: flex; flex-wrap: wrap; gap: 0; margin-top: 26px; }
+      .contact-actions .pill-solid { color: #0a0a0a; }
+      .contact-actions .pill-outline { color: #fff; border-color: #fff; text-shadow: none; }
+      footer { position: relative; z-index: 1; background: var(--paper); border-top: 1px solid var(--line); }
+      .foot { max-width: 1120px; margin: 0 auto; padding: 28px 20px 40px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; font-size: 14px; color: var(--muted); }
+      @media (min-width: 640px) { .foot { padding: 28px 32px 40px; } }
+      .foot a { text-decoration: underline; text-underline-offset: 3px; }
+
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .cursor { animation: none; }
+        .pills { transition: none; }
+      }
+    </style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "How to Hire an AI Video Producer for a Faceless YouTube Channel (Checklist)", "description": "A practical checklist for hiring an AI video producer for a faceless YouTube channel: what to ask, red flags, a brief template and how to run a low-risk trial.", "url": "https://profile-video-ai-freelance.vercel.app/guides/how-to-hire-ai-video-producer-faceless-youtube.html", "mainEntityOfPage": "https://profile-video-ai-freelance.vercel.app/guides/how-to-hire-ai-video-producer-faceless-youtube.html", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "inLanguage": "en", "image": "https://profile-video-ai-freelance.vercel.app/assets/img-0276f1d849.webp", "author": {"@type": "Person", "name": "Ben", "url": "https://profile-video-ai-freelance.vercel.app/"}, "publisher": {"@type": "Person", "name": "Ben", "url": "https://profile-video-ai-freelance.vercel.app/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Ben — AI video producer", "item": "https://profile-video-ai-freelance.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "Hiring checklist", "item": "https://profile-video-ai-freelance.vercel.app/guides/how-to-hire-ai-video-producer-faceless-youtube.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What should I ask an AI video producer before hiring?", "acceptedAnswer": {"@type": "Answer", "text": "Ask to see full videos on channels they run themselves, who writes the script, whether you approve it before production, what revisions are included and what counts as an add-on."}}, {"@type": "Question", "name": "What are the red flags?", "acceptedAnswer": {"@type": "Answer", "text": "Guaranteed monetization or views, no script approval step, no full videos to watch, vague pricing and unlimited promises with no scope."}}, {"@type": "Question", "name": "How do I test a producer cheaply?", "acceptedAnswer": {"@type": "Answer", "text": "Order one short trial video on your own topic. Ben's trial is $5 for up to 5 minutes, payable after delivery."}}, {"@type": "Question", "name": "What should a brief include?", "acceptedAnswer": {"@type": "Answer", "text": "Niche, topic, a reference channel you like and target length."}}]}]}</script>
+    <style>.prose .sec-sub b{color:var(--ink)} .prose .price-grid{margin-top:8px} .guide-links{display:grid;gap:14px;margin-top:8px} @media(min-width:768px){.guide-links{grid-template-columns:repeat(3,1fr)}} .guide-links a{display:block;background:var(--card);border-radius:var(--radius);padding:22px 20px;text-decoration:none;font-family:var(--font-heading);font-size:18px;line-height:1.3} .guide-links a span{display:block;font-family:var(--font-body);font-size:13px;color:var(--muted);margin-top:8px} .guide-links a:hover{background:var(--ink);color:var(--paper)} .guide-links a:hover span{color:inherit;opacity:.7} .crumbs{font-size:13px;color:var(--muted);margin:0 0 18px} .crumbs a{text-decoration:underline;text-underline-offset:3px}</style>
+  </head>
+  <body>
+    <img class="bg-poster" src="/assets/img-0276f1d849.webp" alt="" fetchpriority="high" aria-hidden="true" />
+    <video id="bgVideo" class="bg-video" muted playsinline preload="auto" aria-hidden="true">
+      <source src="/assets/bg-2979d453.webm" type="video/webm" />
+      <source src="/assets/bg-d07bac7b.mp4" type="video/mp4" />
+    </video>
+    <div class="bg-scrim" aria-hidden="true"></div>
+    <div class="scrub-hint" aria-hidden="true">← move your mouse — the film follows →</div>
+
+    
+    <header class="nav">
+      <a class="logo" href="/">Ben<sup style="font-size:0.45em;">®</sup><span class="ast">✳︎</span></a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="/#work">Work</a>,&nbsp;
+        <a href="/#pricing">Pricing</a>,&nbsp;
+        <a href="/#process">Process</a>,&nbsp;
+        <a href="/#faq">FAQ</a>
+      </nav>
+      <a class="nav-cta" href="#contact">Get in touch</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </header>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="/#work">Work</a><a href="/#pricing">Pricing</a><a href="/#process">Process</a><a href="/#faq">FAQ</a>
+      <a href="#contact" class="under">Get in touch</a>
+    </div>
+
+    <section class="hero" id="top">
+      <div class="hero-inner">
+        <h1 class="blur-label">How to hire an AI video producer<br />without getting burned</h1>
+        <p class="typewriter"><span id="twText"></span><span class="cursor" id="twCursor"></span></p>
+        <div class="pills" id="pills">
+          <a class="pill pill-solid" href="#faq">Quick answers</a>
+          <a class="pill pill-solid" href="/#pricing">Pricing</a>
+          <a class="pill pill-solid" href="/">Home</a>
+          <button class="pill pill-outline" id="copyEmail" type="button"><span>Reach me: <span class="mail">daichunghy@gmail.com</span></span>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button>
+        </div>
+        <p class="copied-note" id="copiedNote">Email copied — I reply within 12 hours (GMT+7).</p>
+      </div>
+    </section>
+
+    <main class="sheet">
+      <section class="wrap" style="padding-bottom:0"><p class="crumbs"><a href="/">Ben</a> / Hiring checklist</p></section>
+      
+<section class="wrap prose" style="padding-bottom:24px">
+  <div class="sec-head"><span class="sec-num">01</span><h2>Five checks before you pay</h2></div>
+  <p class="sec-sub">Anyone can post AI clips. What you are hiring is judgement: structure, pacing and quality control. These checks separate producers from prompt-pushers.</p>
+  <div class="steps">
+    <div class="step"><span class="n">Check 1</span><h3>Watch full videos</h3><p>Not a showreel. Full videos, ideally on channels the producer runs themselves with real view data.</p></div>
+    <div class="step"><span class="n">Check 2</span><h3>Script approval</h3><p>You should approve the script before visuals are made. That is where videos are won or lost.</p></div>
+    <div class="step"><span class="n">Check 3</span><h3>Fixed scope and price</h3><p>Length, revisions and add-ons written down before work starts.</p></div>
+    <div class="step"><span class="n">Check 4</span><h3>Honest claims</h3><p>Nobody can guarantee monetization or views. Walk away from anyone who does.</p></div>
+  </div>
+</section>
+<section class="wrap prose">
+  <div class="sec-head"><span class="sec-num">02</span><h2>A brief that gets a good first draft</h2></div>
+  <div class="work-grid">
+    <article class="work-card"><span class="tag">Brief template</span><h3>Four lines, ten minutes</h3><ul><li>Niche: history, education, finance…</li><li>Topic: one specific story or lesson</li><li>Reference: a channel you want to feel like</li><li>Length: target minutes, or Short</li></ul></article>
+    <article class="work-card"><span class="tag">Low-risk start</span><h3>Run a trial first</h3><p>One short video on your own topic, up to 5 minutes. In my case it is $5, payable after delivery, with the script for your approval first.</p>
+      <a class="watch" href="/guides/faceless-youtube-video-production-pricing.html">See the pricing guide →</a></article>
+  </div>
+</section>
+<section class="wrap prose">
+  <div class="sec-head"><span class="sec-num">03</span><h2>Proof from channels I run</h2></div>
+  <div class="work-grid">
+    <article class="work-card"><span class="tag">Long-form · Storytelling</span><h3>Chuyện Kể Trung Hoa</h3><p>25–30 minute cinematic episodes, built scene by scene.</p><a class="watch" href="https://www.youtube.com/@ChuyenKeTrungHoa" target="_blank" rel="noopener">Watch the channel ↗</a></article>
+    <article class="work-card"><span class="tag">Shorts · Education</span><h3>Pocket English Daily</h3><p>140 videos and 73,586 views, including a 15-Short series produced, checked and scheduled end to end.</p><a class="watch" href="https://www.youtube.com/@PocketEnglishDaily" target="_blank" rel="noopener">Watch the channel ↗</a></article>
+  </div>
+</section>
+
+      <section class="wrap" id="faq">
+        <div class="sec-head"><span class="sec-num">Q&amp;A</span><h2>Quick answers</h2></div>
+        <div class="faq"><details class="faq-item"><summary>What should I ask an AI video producer before hiring?</summary><p>Ask to see full videos on channels they run themselves, who writes the script, whether you approve it before production, what revisions are included and what counts as an add-on.</p></details><details class="faq-item"><summary>What are the red flags?</summary><p>Guaranteed monetization or views, no script approval step, no full videos to watch, vague pricing and unlimited promises with no scope.</p></details><details class="faq-item"><summary>How do I test a producer cheaply?</summary><p>Order one short trial video on your own topic. Ben&#x27;s trial is $5 for up to 5 minutes, payable after delivery.</p></details><details class="faq-item"><summary>What should a brief include?</summary><p>Niche, topic, a reference channel you like and target length.</p></details></div>
+      </section>
+      <section class="wrap"><div class="sec-head"><span class="sec-num">Next</span><h2>More guides</h2></div>
+        <div class="guide-links"><a href="/guides/faceless-youtube-video-production-pricing.html">Pricing guide<span>Every tier, add-on and discount, line by line.</span></a><a href="/guides/ai-history-storytelling-youtube-videos.html">History storytelling workflow<span>The workflow behind a 25-minute story.</span></a><a href="/">Home — work, pricing and process<span>Everything on one page.</span></a></div></section>
+      <section class="wrap" id="contact">
+        <div class="contact-band">
+          <h2>First video: $5.<br />Delivered in 48 hours.</h2>
+          <p>Send me your niche and one topic. You'll get a script draft to approve first — if the script doesn't hook you, walk away.</p>
+          <div class="contact-actions">
+            <a class="pill pill-solid" href="mailto:daichunghy@gmail.com?subject=I%20want%20a%20trial%20video&body=Hi%20Ben%2C%0A%0AMy%20channel%20niche%3A%0ATopic%3A%0AReference%20channel%3A%0A">Start the trial</a>
+            <button class="pill pill-outline" id="copyEmail2" type="button"><span>Copy: <span class="mail">daichunghy@gmail.com</span></span>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button>
+          </div>
+          <p class="copied-note" id="copiedNote2" style="color:inherit;">Email copied — talk soon.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="foot">
+        <span>Ben — AI video production · Vietnam (GMT+7), working worldwide</span>
+        <span><a href="https://www.youtube.com/@ChuyenKeTrungHoa" target="_blank" rel="noopener">Chuyện Kể Trung Hoa</a> · <a href="https://www.youtube.com/@PocketEnglishDaily" target="_blank" rel="noopener">Pocket English Daily</a></span>
+        <span><a href="/">English</a> · <a href="/cn.html">简体中文</a> · <a href="/tw.html">繁體中文</a></span>
+      </div>
+    <div class="foot"><span>Guides: <a href="/guides/faceless-youtube-video-production-pricing.html">Pricing guide</a> · <a href="/guides/ai-history-storytelling-youtube-videos.html">History storytelling workflow</a> · <a href="/guides/how-to-hire-ai-video-producer-faceless-youtube.html">Hiring checklist</a></span></div>
+    </footer>
+
+    <script>
+      (function () {
+        var EMAIL = 'daichunghy@gmail.com';
+
+        /* ----- background video: mouse-scrubbed, per supplied spec ----- */
+        var video = document.getElementById('bgVideo');
+        var SENSITIVITY = 0.8;
+        var targetTime = 0, prevX = null, seeking = false, ready = false;
+        function clampSeek() {
+          if (!ready || !video.duration) return;
+          if (targetTime < 0) targetTime = 0;
+          if (targetTime > video.duration) targetTime = video.duration;
+        }
+        function requestSeek() {
+          if (!ready || seeking) return;
+          if (Math.abs(video.currentTime - targetTime) < 0.02) return;
+          seeking = true;
+          try { video.currentTime = targetTime; } catch (e) { seeking = false; }
+        }
+        /* The hero still is a real <img> (paints with the HTML, no JS
+           needed); the film itself uses real sources with preload="auto"
+           and takes over the same spot as soon as its first frame seeks in. */
+        video.addEventListener('loadedmetadata', function () {
+          ready = true; targetTime = Math.min(2.5, video.duration / 2);
+          clampSeek(); requestSeek();
+        });
+        video.addEventListener('seeked', function () { seeking = false; requestSeek(); });
+        var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!reduceMotion) {
+          window.addEventListener('mousemove', function (e) {
+            if (prevX === null) { prevX = e.clientX; return; }
+            var delta = e.clientX - prevX; prevX = e.clientX;
+            if (!ready || !video.duration) return;
+            targetTime += (delta / window.innerWidth) * SENSITIVITY * video.duration;
+            clampSeek(); requestSeek();
+          }, { passive: true });
+          var lastTouchX = null;
+          window.addEventListener('touchmove', function (e) {
+            if (!e.touches.length) return;
+            var x = e.touches[0].clientX;
+            if (lastTouchX === null) { lastTouchX = x; return; }
+            var delta = x - lastTouchX; lastTouchX = x;
+            if (!ready || !video.duration) return;
+            targetTime += (delta / window.innerWidth) * SENSITIVITY * video.duration;
+            clampSeek(); requestSeek();
+          }, { passive: true });
+          window.addEventListener('touchend', function () { lastTouchX = null; });
+        }
+
+        /* ----- typewriter ----- */
+        var TEXT = 'Before you hire anyone, run this checklist. It takes five minutes and saves a month.';
+        var out = document.getElementById('twText');
+        var cursor = document.getElementById('twCursor');
+        if (reduceMotion) {
+          out.textContent = TEXT; cursor.style.display = 'none';
+        } else {
+          var i = 0;
+          setTimeout(function () {
+            var timer = setInterval(function () {
+              i += 2;
+              out.textContent = TEXT.slice(0, i);
+              if (i >= TEXT.length) { clearInterval(timer); cursor.style.display = 'none'; }
+            }, 30);
+          }, 250);
+        }
+
+        /* ----- pills fade-in, 400ms after load ----- */
+        window.addEventListener('load', function () {
+          setTimeout(function () { document.getElementById('pills').classList.add('visible'); }, 400);
+        });
+        setTimeout(function () { document.getElementById('pills').classList.add('visible'); }, 1600);
+
+        /* ----- copy email ----- */
+        function wireCopy(id, noteId) {
+          var btn = document.getElementById(id), note = document.getElementById(noteId);
+          if (!btn) return;
+          btn.addEventListener('click', function () {
+            function done() {
+              note.classList.add('show');
+              setTimeout(function () { note.classList.remove('show'); }, 2600);
+            }
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(EMAIL).then(done, done);
+            } else { done(); }
+          });
+        }
+        wireCopy('copyEmail', 'copiedNote');
+        wireCopy('copyEmail2', 'copiedNote2');
+
+        /* ----- mobile menu ----- */
+        var burger = document.getElementById('burger');
+        var menu = document.getElementById('mobileMenu');
+        burger.addEventListener('click', function () {
+          var open = menu.classList.toggle('open');
+          burger.classList.toggle('open', open);
+          burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        menu.querySelectorAll('a').forEach(function (a) {
+          a.addEventListener('click', function () {
+            menu.classList.remove('open'); burger.classList.remove('open');
+            burger.setAttribute('aria-expanded', 'false');
+          });
+        });
+
+        /* ----- currency toggle ----- */
+        var btnUsd = document.getElementById('curUsd'), btnVnd = document.getElementById('curVnd');
+        function setCurrency(vnd) {
+          btnUsd.classList.toggle('on', !vnd); btnVnd.classList.toggle('on', vnd);
+          document.querySelectorAll('.amount').forEach(function (el) {
+            el.textContent = vnd ? el.getAttribute('data-vnd') : el.getAttribute('data-usd');
+          });
+        }
+        if (btnUsd) btnUsd.addEventListener('click', function () { setCurrency(false); });
+        if (btnVnd) btnVnd.addEventListener('click', function () { setCurrency(true); });
+      })();
+    </script>
+  
+</body>
+</html>
