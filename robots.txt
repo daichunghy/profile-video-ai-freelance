@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://profile-video-ai-freelance.vercel.app/sitemap.xml
