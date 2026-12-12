@@ -76,6 +76,10 @@
         object-fit: cover; object-position: 70% center;
         background: transparent;
       }
+      .bg-video { visibility: hidden; }
+      @media (min-width: 768px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+        .bg-video.has-frame { visibility: visible; }
+      }
       .bg-scrim {
         position: fixed; inset: 0; z-index: 0; pointer-events: none;
         background: linear-gradient(100deg, rgba(255,255,255,0.55) 0%, rgba(255,255,255,0.12) 46%, rgba(255,255,255,0) 70%);
@@ -95,7 +99,10 @@
         font-size: 12px; letter-spacing: 0.04em; color: var(--ink); opacity: 0.55;
         pointer-events: none; user-select: none;
       }
-      @media (max-width: 767px) { .scrub-hint { display: none; } }
+      .scrub-hint { display: none; }
+      @media (min-width: 768px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+        .scrub-hint { display: block; }
+      }
 
       /* ---------- navbar ---------- */
       .nav {
@@ -299,9 +306,9 @@
   </head>
   <body>
     <img class="bg-poster" src="/assets/img-0276f1d849.webp" alt="" fetchpriority="high" aria-hidden="true" />
-    <video id="bgVideo" class="bg-video" muted playsinline preload="auto" aria-hidden="true">
-      <source src="/assets/bg-2979d453.webm" type="video/webm" />
-      <source src="/assets/bg-d07bac7b.mp4" type="video/mp4" />
+    <video id="bgVideo" class="bg-video" muted playsinline preload="none" aria-hidden="true">
+      <source data-src="/assets/bg-2979d453.webm" type="video/webm" />
+      <source data-src="/assets/bg-d07bac7b.mp4" type="video/mp4" />
     </video>
     <div class="bg-scrim" aria-hidden="true"></div>
     <div class="scrub-hint" aria-hidden="true">← move your mouse, the film follows →</div>
@@ -400,50 +407,45 @@
       (function () {
         var EMAIL = 'daichunghy@gmail.com';
 
-        /* ----- background video: mouse-scrubbed, per supplied spec ----- */
+        /* Keep the poster on touch devices and for reduced-motion or data-saving users. */
         var video = document.getElementById('bgVideo');
-        var SENSITIVITY = 0.8;
-        var targetTime = 0, prevX = null, seeking = false, ready = false;
-        function clampSeek() {
-          if (!ready || !video.duration) return;
-          if (targetTime < 0) targetTime = 0;
-          if (targetTime > video.duration) targetTime = video.duration;
-        }
+        var scrub = window.matchMedia('(min-width: 768px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)');
+        var started = false, ready = false, seeking = false, targetTime = 0, prevX = null;
         function requestSeek() {
-          if (!ready || seeking) return;
-          if (Math.abs(video.currentTime - targetTime) < 0.02) return;
+          if (!ready || seeking || Math.abs(video.currentTime - targetTime) < 0.02) return;
           seeking = true;
           try { video.currentTime = targetTime; } catch (e) { seeking = false; }
         }
-        /* The hero still is a real <img> (paints with the HTML, no JS
-           needed); the film itself uses real sources with preload="auto"
-           and takes over the same spot as soon as its first frame seeks in. */
         video.addEventListener('loadedmetadata', function () {
-          ready = true; targetTime = Math.min(2.5, video.duration / 2);
-          clampSeek(); requestSeek();
+          ready = Number.isFinite(video.duration) && video.duration > 0;
+          targetTime = ready ? Math.min(2.5, video.duration / 2) : 0;
+          requestSeek();
         });
-        video.addEventListener('seeked', function () { seeking = false; requestSeek(); });
+        video.addEventListener('seeked', function () {
+          seeking = false;
+          video.classList.add('has-frame');
+          requestSeek();
+        });
+        window.addEventListener('mousemove', function (e) {
+          if (!scrub.matches || (navigator.connection && navigator.connection.saveData)) {
+            prevX = null;
+            return;
+          }
+          if (!started) {
+            started = true;
+            video.querySelectorAll('source[data-src]').forEach(function (source) {
+              source.src = source.dataset.src;
+            });
+            video.preload = 'auto';
+            video.load();
+          }
+          var delta = prevX === null ? 0 : e.clientX - prevX;
+          prevX = e.clientX;
+          if (!ready || !delta) return;
+          targetTime = Math.max(0, Math.min(video.duration, targetTime + delta / window.innerWidth * 0.8 * video.duration));
+          requestSeek();
+        }, { passive: true });
         var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        if (!reduceMotion) {
-          window.addEventListener('mousemove', function (e) {
-            if (prevX === null) { prevX = e.clientX; return; }
-            var delta = e.clientX - prevX; prevX = e.clientX;
-            if (!ready || !video.duration) return;
-            targetTime += (delta / window.innerWidth) * SENSITIVITY * video.duration;
-            clampSeek(); requestSeek();
-          }, { passive: true });
-          var lastTouchX = null;
-          window.addEventListener('touchmove', function (e) {
-            if (!e.touches.length) return;
-            var x = e.touches[0].clientX;
-            if (lastTouchX === null) { lastTouchX = x; return; }
-            var delta = x - lastTouchX; lastTouchX = x;
-            if (!ready || !video.duration) return;
-            targetTime += (delta / window.innerWidth) * SENSITIVITY * video.duration;
-            clampSeek(); requestSeek();
-          }, { passive: true });
-          window.addEventListener('touchend', function () { lastTouchX = null; });
-        }
 
         /* ----- typewriter ----- */
         var TEXT = 'Before you hire anyone, run this checklist. It takes five minutes and saves a month.';
